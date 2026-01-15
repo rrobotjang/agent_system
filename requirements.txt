@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+yfinance
+ccxt
+python-dotenv
+fastapi[all]
+uvicorn
+scikit-learn
+torch
+gradio
+openai>=1.0
+google-generativeai
+requests

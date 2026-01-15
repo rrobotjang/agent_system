@@ -1,0 +1,13 @@
+venv/
+agent/
+data/
+*.log
+__pycache__/
+.env
+.git/
+*.pyc
+mpc_heartbeat.log
+live_runner_multi*.log
+dashboard.log
+live_runner.log
+live_runner_new.log
